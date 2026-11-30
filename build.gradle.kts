@@ -1,16 +1,15 @@
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
 buildscript {
     dependencies {
-        classpath("com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:1.9.10-1.0.13")
+        classpath("com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:2.3.6")
     }
 }
 
 plugins {
-    id("com.android.application") version "8.13.2" apply false
-    id("com.android.library") version "8.13.2" apply false
-    id("org.jetbrains.kotlin.android") version "1.9.0" apply false
-    id("com.google.dagger.hilt.android") version "2.48" apply false
-    id("androidx.navigation.safeargs.kotlin") version "2.7.5" apply false
+    id("com.android.application") version "9.5.3" apply false
+    id("com.android.library") version "9.5.3" apply false
+    id("com.google.dagger.hilt.android") version "2.60" apply false
+    alias(libs.plugins.kotlin.parcelize) apply false
 }
 
 tasks.register("clean", Delete::class) {

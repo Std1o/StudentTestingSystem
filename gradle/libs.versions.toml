@@ -1,4 +1,5 @@
 [versions]
+kotlin = "2.4.10"
 activityCompose = "1.7.2"
 activityComposeVersion = "1.11.0"
 appcompat = "1.6.1"
@@ -10,8 +11,8 @@ converterGson = "2.9.0"
 coreKtx = "1.12.0"
 espressoCore = "3.5.1"
 glide = "4.16.0"
-hiltAndroid = "2.46.1"
-hiltCompiler = "2.48"
+hiltAndroid = "2.60"
+hiltCompiler = "2.60"
 hiltNavigationCompose = "1.0.0"
 junit = "4.13.2"
 junitVersion = "1.1.5"
@@ -93,3 +94,5 @@ ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
 
 [plugins]
 
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }
