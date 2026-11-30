@@ -22,5 +22,5 @@ jobs:
         run: ./gradlew testDebugUnitTest
 
       - name: Android Test Report
-        uses: Std1o/android-test-report-action@v1.2.1
+        uses: Std1o/android-test-report-action@v1.2.2
         if: ${{ always() }} # IMPORTANT: run Android Test Report regardless
