@@ -21,7 +21,7 @@ class GetResultUseCaseTest {
 
     @Test
     fun `when 404 returns NoResult state`() = runTest {
-        repository.getResultResponse = OperationState.ErrorSingle("Not found", 404)
+        repository.getResultResponse = OperationState.Error("Not found", 404)
         val expected = ResultState.NoResult
         val actual = getResultUseCase(1, 1)
         assertEquals(expected, actual)
@@ -29,9 +29,9 @@ class GetResultUseCaseTest {
 
     @Test
     fun `all errors except 404 returns Error state`() = runTest {
-        repository.getResultResponse = OperationState.ErrorSingle("Access error", 403)
+        repository.getResultResponse = OperationState.Error("Access error", 403)
         val actual = getResultUseCase(-1, 1)
-        assertTrue(actual is OperationState.ErrorSingle)
+        assertTrue(actual is OperationState.Error)
     }
 
     @Test
