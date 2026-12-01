@@ -14,12 +14,6 @@ abstract class OperationStateListMapper<I, O> :
                 input.operationType
             )
 
-            is OperationState.ErrorSingle -> OperationState.ErrorSingle(
-                input.exception,
-                input.code,
-                input.operationType
-            )
-
             is OperationState.Loading -> OperationState.Loading(input.operationType)
             is OperationState.Success -> OperationState.Success(input.data.map(::getSuccess))
         }

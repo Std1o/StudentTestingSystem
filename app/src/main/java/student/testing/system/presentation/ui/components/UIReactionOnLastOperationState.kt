@@ -27,7 +27,7 @@ fun <T> UIReactionOnLastOperationState(
     }
     with(event) {
         when (this) {
-            is OperationState.ErrorSingle -> {
+            is OperationState.Error -> {
                 LaunchedEffect(event) { // the key define when the block is relaunched
                     onError?.invoke(exception, code, operationType)
                         ?: snackbarHostState.showSnackbar(exception)

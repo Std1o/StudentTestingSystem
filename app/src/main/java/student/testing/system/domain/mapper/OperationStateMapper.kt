@@ -13,12 +13,6 @@ abstract class OperationStateMapper<I, O> : Mapper<OperationState<I>, OperationS
                 input.operationType
             )
 
-            is OperationState.ErrorSingle -> OperationState.ErrorSingle(
-                input.exception,
-                input.code,
-                input.operationType
-            )
-
             is OperationState.Loading -> OperationState.Loading(input.operationType)
             is OperationState.Success -> OperationState.Success(getSuccess(input))
         }
