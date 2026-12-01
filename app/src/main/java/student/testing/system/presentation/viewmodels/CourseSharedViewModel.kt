@@ -3,9 +3,9 @@ package student.testing.system.presentation.viewmodels
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
-import lilith.domain.SingleEventFlow
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.launch
+import stdio.lilith.core.util.SingleEventFlow
 import student.testing.system.domain.models.Course
 import student.testing.system.domain.models.Test
 import javax.inject.Inject

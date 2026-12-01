@@ -7,9 +7,9 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import lilith.domain.SingleEventFlow
 import lilith.presentation.viewmodel.StatesViewModel
 import stdio.lilith.core.delegates.StateFlowVar.Companion.stateFlowVar
+import stdio.lilith.core.util.SingleEventFlow
 import student.testing.system.common.CoursePermissions
 import student.testing.system.common.CourseReviewNavigation
 import student.testing.system.domain.models.Course
